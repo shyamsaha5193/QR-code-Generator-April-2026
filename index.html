@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>QR code generator for url</title>
+	<link rel="stylesheet" type="text/css" href="style.css">
+</head>
+<body>
+	<h1 align="center">Generate QR Code </h1>
+	<!-- This is the entry data section for generating qr code-->
+	<div class="enterqr">
+		<input class="enterurl" id="qr-text" type="url" placeholder="Enter the URL"> 
+		<button id="generate-button" onclick="generateQR()">Generate QR</button>	
+		<span id="qrcode-placeholder"></span>
+	</div>
+	<span id="qrcode-placeholder"></span>
+
+<script type="text/javascript" src="https://cdn.jsdelivr.net/npm/qrcode-generator@2.0.4/dist/qrcode.min.js"></script>
+<script type="text/javascript" src="script.js"></script>
+</body>
+</html>

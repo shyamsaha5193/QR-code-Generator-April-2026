@@ -1,0 +1,23 @@
+.enterqr
+{
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	flex-direction: column;
+	gap: 20px;
+	padding: 20px;
+	margin: 20px;
+	/*box-sizing: border-box;*/
+}
+.enterurl
+{
+	height: 30px;
+	width: 50%;
+}
+#generate-button
+{
+	width: 100px;
+	height: 50px;
+	border-radius: 8px;
+	background-color: yellow;
+}
